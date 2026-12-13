@@ -1,6 +1,6 @@
 {
   "address_count": 10000,
-  "generated_at": "2026-12-06T04:24:33+00:00",
-  "sha256": "56715034b4ade5f7bc427db44550fd428f3af4da049f15df39e961ff5592396c",
+  "generated_at": "2026-12-13T10:48:27+00:00",
+  "sha256": "a68e284b41c10bc1263a3bd8f30eacc33eab670d2150e10033a30de3023cbeba",
   "source": "https://eth.blockscout.com/api/v2/addresses"
 }
